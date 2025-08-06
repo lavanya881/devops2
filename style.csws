@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 40px;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* Heading style */
+h1 {
+    color: #2c3e50;
+    font-size: 2.5em;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 10px;
+}
+
+/* Paragraph style */
+p {
+    font-size: 1.2em;
+}
+
+/* Link style */
+a {
+    color: #007BFF;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
